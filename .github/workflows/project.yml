@@ -20,7 +20,7 @@ jobs:
       - name: Build a study plan and report
         run: python studyload.py --input data/demo.json --output dist
       - name: Publish plan files
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: studyload-report
           path: |
@@ -38,7 +38,7 @@ jobs:
         with:
           python-version: '3.13'
       - name: Retrieve generated plan
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: studyload-report
           path: dist
